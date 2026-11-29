@@ -9,18 +9,18 @@ Version: 1.0
 Architectures: arm64 armhf
 Components: jammy jammy-32-7 noble noble-32-7
 Description: L4T Debian Packages Repo
-Date: Fri, 09 Oct 2026 00:15:51 +0000
+Date: Sun, 29 Nov 2026 03:09:16 +0000
 MD5Sum:
- 6c839b75e71bb44813aacf0bc6483f3d 866 Release.gpg
+ 01e068ad99e755d5e27adbca445ae8ab 866 Release.gpg
  8dcc05643145c9847d5dd71931934a85 45100 jammy/binary-arm64/Packages.gz
  8e46da68c9733d8f9893383c4e77ad07 157855 jammy/binary-arm64/Packages
  29456e8a9bccc0335c07d4cc3edb8613 32589 jammy/binary-armhf/Packages.gz
  d0561ba17d55115a8e3429d96e15ef14 96515 jammy/binary-armhf/Packages
- b87dc483dad01928a6be4bff264a623e 30011 noble/binary-arm64/Packages.gz
- de862e2b387812dac6dbcb29317f2102 115741 noble/binary-arm64/Packages
+ 7cc63e87245abccfd242e874a0091359 30015 noble/binary-arm64/Packages.gz
+ dbfbd49664e002d16d6f2ae9c8af81b7 115744 noble/binary-arm64/Packages
  bb35080145100fbe51a4e328a7f5877a 15133 noble/binary-armhf/Packages.gz
  79501d283da3cf3d28359bfc09b9ad41 40727 noble/binary-armhf/Packages
- b5f54841d9d635f26216d365848ce5c7 5618 InRelease
+ ac53e38be2f14dbb1805113a10049830 5618 InRelease
  c65ac0f4af5df9037de7e90d82337072 2902 jammy-32-7/binary-arm64/Packages.gz
  14a5303208a9ba5c939685b9894cdc7e 11151 jammy-32-7/binary-arm64/Packages
  dceaa89db36a3a4283eb139d46330ebc 537 jammy-32-7/binary-armhf/Packages.gz
@@ -30,16 +30,16 @@ MD5Sum:
  241b061b6362503b1b05774ecf154ee7 535 noble-32-7/binary-armhf/Packages.gz
  0e3d30e270d2c7b8d9f06a6c80d4902b 1217 noble-32-7/binary-armhf/Packages
 SHA1:
- 8b8a0f29cd668c26801d585e821b43400227af29 866 Release.gpg
+ df640867b1d79fd1a7b3a2c032e6016a9c5ac9e6 866 Release.gpg
  86b4a49461eb9a1680207907e22a9636d0980be2 45100 jammy/binary-arm64/Packages.gz
  d49d10143c2d62a9e388601bf3861e06ab233b61 157855 jammy/binary-arm64/Packages
  7313f274564d22a769f336cea96ba4ec0b915b07 32589 jammy/binary-armhf/Packages.gz
  665fabdce8cb409cad233ee8127aaf26ff69f039 96515 jammy/binary-armhf/Packages
- 54eaba508623f3fef822af745cd93a312943e7ca 30011 noble/binary-arm64/Packages.gz
- cb213e7b9554f8ccaa7a4e95e26bdacc852a99ce 115741 noble/binary-arm64/Packages
+ 3da3073d0b263848492ad8543b0f2198d787a021 30015 noble/binary-arm64/Packages.gz
+ bb5d6c9085df12ea577a23a2112b39b6138a5b69 115744 noble/binary-arm64/Packages
  fa02b4921a5bd129de248598a6b152d0a06a3793 15133 noble/binary-armhf/Packages.gz
  c61a7813284c6d896b8ac0a98a01af4827a2528f 40727 noble/binary-armhf/Packages
- 1c47f05ace7f3430a6ba25414525857860f18658 5618 InRelease
+ a0645d1bac692b1228014f22d414ae5ff41f42d9 5618 InRelease
  bce97bd4d9081eba0f9d2335efbc699b9580b0f4 2902 jammy-32-7/binary-arm64/Packages.gz
  bb762a8892f358b96fe383ecb89d5b4d710e3662 11151 jammy-32-7/binary-arm64/Packages
  46cd89980d974f5806dd2794e801be12986aec4e 537 jammy-32-7/binary-armhf/Packages.gz
@@ -49,16 +49,16 @@ SHA1:
  f66390905032e3ce18f5275017040c8777979ff2 535 noble-32-7/binary-armhf/Packages.gz
  bb43dee9093408215d35c27ca1d62fe33bb81e9b 1217 noble-32-7/binary-armhf/Packages
 SHA256:
- da68f8d7598100d1ae80f1670912110f170e65ca9931556071ed2a42239ed02c 866 Release.gpg
+ 2d082b03eec2949810cda45afb6056b13dd4f7eda36227e477553db9996029fa 866 Release.gpg
  5be84e51d87a5d752324ec09eee44a32ef798d9052c56c77b0f0316507f720a2 45100 jammy/binary-arm64/Packages.gz
  440aac27d34e5f4894f21b4911b23c1945462846c77f960070df3b6264a2119b 157855 jammy/binary-arm64/Packages
  0c288761a06113cfbfb3c44af8a196a83538c81694dc0cd38bd0ad8d882d197e 32589 jammy/binary-armhf/Packages.gz
  ca6bead82f7214b5978c18892d8863f3a4ba07f4f8326afcd6cb1c4dadfa54fa 96515 jammy/binary-armhf/Packages
- edcf6fc22d8af283f3259c04c352525f0c71473be61254224432e92b8338d2fd 30011 noble/binary-arm64/Packages.gz
- d5a39deb3f126c4fc65989d466b744256d605f9183f27370d1371a52dc937d42 115741 noble/binary-arm64/Packages
+ a12afd1dfa75db36ec62fde8caecd13ef6a1f655c3efd87e1d1b0fd40f6f8c13 30015 noble/binary-arm64/Packages.gz
+ 9359c65a281d0b61d271fb2833f1df225e3168501f61b1d118156a525f02a651 115744 noble/binary-arm64/Packages
  0f9e97420e1fd6db69dc75f9530f557ab9dbc997f68a58c9a24ab8173acdf688 15133 noble/binary-armhf/Packages.gz
  4b806c11c650c3bce95742f4cbfb4d0472c5aa3d3204284a9eed854c1e525b90 40727 noble/binary-armhf/Packages
- a99a500bcd9ea9982d3ef6b65c0978cffaecbde7cab5e054ab32a60a6ea0fb4c 5618 InRelease
+ 8f7591b9672387efbc9c77a6090711710416240f6f167b1404e17c53e49a82f8 5618 InRelease
  816d2a8f2370ac817f37928572963f49752879e9998a42d4ed516487d2c933e7 2902 jammy-32-7/binary-arm64/Packages.gz
  fe4d1b9c38b5a1dfc169fb2bf608a1c867b311525b153b22b3c91359452d54dc 11151 jammy-32-7/binary-arm64/Packages
  421a3391915bf9faea0b77e22b68f96bc62466ccdf49701aa50385214e857a62 537 jammy-32-7/binary-armhf/Packages.gz
@@ -69,18 +69,18 @@ SHA256:
  764792027845b6d070f50f8e7109ef3875b5dca06d0599d16fd912db0b9c45ba 1217 noble-32-7/binary-armhf/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQJMBAEBCgA2FiEEG5IMiaQoN4AWSuJnc6Ze3+bJGaUFAmrIMjcYHGRvZmZpY2lh
-bGdtYW5AZ21haWwuY29tAAoJEHOmXt/myRmlG1IP/2HdUztsGqDEJ7kOr3367dy2
-DnpNowkgSZX5QnY2TUmfAW4MdDMZ9TSO3dX8Gpu5YqLBaYId3nRQflxjgto5Zn8Q
-Z3Ph5rzvWSEbIPIk2tyON0HoEaiNQc80JxgX9IDf1Xw0DZrj1yCr5njLLb4EFtKX
-mNMAWirtrXAvCqqNXa7WP9ls8yseIvqjARly2Cgou1uNYIeGogHCPOSoHt10+bqT
-aG9baslcPCgeJZVbgp3w0mZHWbm0upNfPPh3kaMwDJU8Pq/c+vz7LHmqEH4dR7N/
-98Oft33CW9iV8vBxnQDdTynpC1JnxnlLKxBHisw/wi8RtM6hD9lHx1Q2udxEadEA
-P16JkFRstE202fv3HGlC6nl1nMK0WnaoQZ7gJI1belmKGcsbPQV4SS0WOZC11WQ/
-tYlaxgwv6fohINXbNzWcEVlcR4aQ2g1tdGLkJbXSX1/zSlBP9Z/vVryQlH6DnWaY
-2XXnOpYWsReI+A9rByIJzC6zlZ1WNOzH92s/YYSRGy1pLgdyv0vSPwVZDiP1E/vO
-TMm5fZ14fGw1J/Pq++hc+tx758NDtuoP+fzupb51eQpKq/RVKiYa5MQ086f38yi8
-3IxROHOyzv77jszD6sTsXCd6PoafGfgNsjXcE2BlBv3SMWq/NutECJq4nIEJ2F5O
-81+jT+hTEmNzaY+Vbupo
-=6skt
+iQJMBAEBCgA2FiEEG5IMiaQoN4AWSuJnc6Ze3+bJGaUFAmsLl1wYHGRvZmZpY2lh
+bGdtYW5AZ21haWwuY29tAAoJEHOmXt/myRmlS3wP/A5NozvcPCplZLpT06zAKZyU
+eCHLc7c1IPcCsOducqDuUqwVK34Z97Og1nvTgl5IKJhA81qO5Vwe3GHbBPjgzkXA
+qLxfzu1Lzqj48ruDJ2ZEobIdqYCerybJ8cZrhWNNK8j3WI+IqLvIq0bs4oxcq1KQ
+gVo7+6yXyWQkD7dxqs7LtyzVu1WyEJwcBqNWTlixWVKx/MtyftkPHqPObOpKNTro
+ir256+bbK9I2YgkYKzmy1zdyAq/VF64V7bqfLKYvFYypORpSq0/YhH5DUu4juCeJ
+nwFbRmXe8Yy9TmgS2DVXTNByRK1VDc7bHlcr4ZXrz93/DFlSo9SIh7pr1qlX/BjZ
+wKkBGq571lA1tEmUq79XZkk5c7+G1DIQfd1EJ7Zem0Qm+FaS+Uh2fjHIMp5OATlg
+ChEtrhZBfoyBeUKeqhC8Q1yRiBeOd9xAi/VClGIb4mRe3pVBkaTp4FeCRhDuwXw5
+P6YEOfhKJ3oSXlSD8iJ4S2A48ESQauXarGi91nV5PUhnnXI0hSItd7QL5zqnH9Op
+rupaUwEQAqlfOOSSxje8tnhxeoSP/IVQ0/rckGHbTMLVk3PM/O9mlN4GIkbaGWSs
+jwTo80uU8sm6xARWFwJIssmRCM4McpfRZb1eedUdNtjrLNLACeZ/8FPI/y43CyJU
+/no0O/4O1/PuBC4m38ku
+=cro2
 -----END PGP SIGNATURE-----
