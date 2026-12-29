@@ -1915,15 +1915,15 @@ Homepage: https://gitlab.com/switchroot
 Description: Metapackage for Unity only Nintendo Switch configuration packages
 
 Package: vk-layer-tegra-dc-present
-Version: 1.0-2
+Version: 1.0-3
 Architecture: arm64
 Maintainer: theofficialgman <dofficialgman@gmail.com>
 Depends: libc6 (>= 2.34)
-Filename: pool/noble/main/v/vk-layer-tegra-dc-present/vk-layer-tegra-dc-present_1.0-2_arm64.deb
-Size: 278796
-MD5sum: 9b163ed3c9a2c69f9268f3f68db1d8db
-SHA1: 9ed5120277ea917b02f5d900e433e43948ff2ec3
-SHA256: b1c830d0b3aff655f7498ef455a334b0fa2f915f5b9feb679df038d9a6558866
+Filename: pool/noble/main/v/vk-layer-tegra-dc-present/vk-layer-tegra-dc-present_1.0-3_arm64.deb
+Size: 280826
+MD5sum: 65c9220e849309a7693214fb8d9f9d93
+SHA1: adc29d0848ebece90f839e8185da9721d68bc015
+SHA256: 4b451381ef543c2f9ad800986a660ac81bcbdc837724a15527502d3bbded68a5
 Section: embedded
 Priority: optional
 Homepage: https://github.com/theofficialgman/vk_layer_tegra_dc_present
