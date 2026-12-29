@@ -1702,18 +1702,18 @@ Homepage: https://gitlab.com/switchroot
 Description: ALSA UCM2 configuration for the Nintendo Switch
 
 Package: switch-bsp
-Version: 5.1.2-35+24.04
+Version: 5.1.2-36+24.04
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
 Pre-Depends: nvidia-bsp-32-3 | nvidia-bsp-32-7 | nvidia-bsp-36-5
 Breaks: switch-kernel-headers, switch-kde (<< 1.0-11), switch-unity (<< 1.0-9), switch-touch-rules (<< 2.0), switch-dock-handler (<< 3.0-1)
 Replaces: switch-kernel-headers
 Provides: switch-kernel-headers, linux-headers
-Filename: pool/noble/s/switch-bsp/switch-bsp_5.1.2-35+24.04_all.deb
-Size: 42654002
-MD5sum: 7927959c24c6f4071d9579aa0eea6dbf
-SHA1: a5286dae52c3d615f91cb47ef80f5181bc29dd17
-SHA256: b362a19976a216b4fa0ae4c58dbf50c1a095d565ca7d4d45f3973877e7192a67
+Filename: pool/noble/s/switch-bsp/switch-bsp_5.1.2-36+24.04_all.deb
+Size: 42654032
+MD5sum: ed41954ebc63edf9cc69278592ef747c
+SHA1: 7a7ae7e58a12ec616cc6cbf30a6c1e2c063a1e11
+SHA256: 63d91205791c85bc7af38b42cedeac989135750eafa026c5c1ae830703a09001
 Section: embedded
 Priority: required
 Homepage: https://gitlab.com/switchroot
