@@ -1,0 +1,328 @@
+Package: nvidia-bsp-36-5
+Version: 1.0-1
+Architecture: all
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Installed-Size: 3
+Depends: nvidia-l4t-configs (>= 36.5.2-20260716114719+switch1), nvidia-l4t-init (>= 36.5.2-20260716114719+switch1), nvidia-l4t-firmware (>= 36.5.2-20260716114719+switch1), nvidia-l4t-core (>= 36.5.2-20260716114719+switch1), nvidia-l4t-wayland (>= 36.5.2-20260716114719+switch1), nvidia-l4t-x11 (= 36.5.2-20260716114719), nvidia-l4t-3d-core (= 36.5.2-20260716114719), nvidia-l4t-cuda (= 36.5.2-20260716114719), nvidia-l4t-nvsci (= 36.5.2-20260716114719), nvidia-l4t-nvml (= 36.5.2-20260716114719), nvidia-l4t-multimedia (= 36.5.2-20260716114719), nvidia-l4t-multimedia-utils (= 36.5.2-20260716114719), nvidia-l4t-oem-config (>= 36.5.2-20260716114719+switch1), switch-r36-fixes, notify-osd
+Recommends: switch-r36-driver-patches
+Conflicts: nvidia-l4t-tools, nvidia-l4t-libvulkan, nvidia-bsp-32-3, nvidia-bsp-32-7, switch-flatpak, switch-flatpak-32-7
+Breaks: switch-bsp (<< 5.1.2-35)
+Replaces: nvidia-l4t-tools, nvidia-bsp-32-3, nvidia-bsp-32-7
+Provides: nvidia-l4t-tools (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-bsp-36-5/nvidia-bsp-36-5_1.0-1_all.deb
+Size: 3196
+MD5sum: 6fda88427b5c25b40a06525c082a99a0
+SHA1: 048c6328f86d951397e9025aa349f661ec9aff8d
+SHA256: 66798045bd45d8dca90c30b8105bea13a2bdf97f969f8815dcfa30fa75bae513
+Section: embedded
+Priority: required
+Homepage: https://gitlab.com/switchroot
+Description: L4T BSP 36.5.2 Meta Package
+
+Package: nvidia-l4t-3d-core
+Version: 36.5.2-20260716114719
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 248848
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libegl1, libgcc-s1, libstdc++6, libvulkan1, libx11-6, libxext6, nvidia-l4t-firmware (= 36.5.2-20260716114719), nvidia-l4t-init (= 36.5.2-20260716114719), nvidia-l4t-wayland (= 36.5.2-20260716114719), nvidia-l4t-x11 (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-3d-core/nvidia-l4t-3d-core_36.5.2-20260716114719_arm64.deb
+Size: 89326954
+MD5sum: a87e8896a17cdd1ed8b03425ee9a4215
+SHA1: b12e3d405956484ed3fdb290557472c08a23c35e
+SHA256: 78944c0ca8a1f12f5bf890746f3920f7aed6d2e8fa883c996d7e4ebba6901996
+Section: graphics
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA GL EGL Package
+
+Package: nvidia-l4t-configs
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 1427
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Provides: nvidia-l4t-configs (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-configs/nvidia-l4t-configs_36.5.2-20260716114719+switch1_arm64.deb
+Size: 1413884
+MD5sum: 853043c8fcb0a0caf3aa759b4999ff2d
+SHA1: 50e4d5f0cb9399637cc87ade8f38b91613bfdd5b
+SHA256: ba0fd126db12a97c41b80063589583a5acc9b547bf4441426efa2f86f6cde2bd
+Section: misc
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA configs debian package
+
+Package: nvidia-l4t-core
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 9883
+Depends: libc6, libegl1, libexpat1, libgcc-s1, libstdc++6
+Conflicts: nvidia-l4t-ccp-generic
+Replaces: nvidia-l4t-ccp-generic
+Provides: nvidia-l4t-core (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-core/nvidia-l4t-core_36.5.2-20260716114719+switch1_arm64.deb
+Size: 2963212
+MD5sum: 49fbccd6ea00174d93594078b093a99b
+SHA1: 6ccd14f624c013199befccbb6ee284f5314ca6ac
+SHA256: 8f0c909ef1e2671a773d05093d4b24a0bc4619ea44bb55bdcc16d11333a85023
+Section: libs
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Core Package
+
+Package: nvidia-l4t-cuda
+Version: 36.5.2-20260716114719
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 41105
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libstdc++6
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-cuda/nvidia-l4t-cuda_36.5.2-20260716114719_arm64.deb
+Size: 6661256
+MD5sum: 01d20d2458542744886685677fa23f9d
+SHA1: 65b000d89148d6ff25226285adca6a9f50a00c63
+SHA256: 88ea0b4e4da52ad4c8f7c1a68dd4040871bcdb88ce5e90856182f6bfd84cba5a
+Section: libs
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA CUDA Package
+
+Package: nvidia-l4t-firmware
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 1736
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libgcc-s1, libstdc++6
+Provides: nvidia-l4t-firmware (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-firmware/nvidia-l4t-firmware_36.5.2-20260716114719+switch1_arm64.deb
+Size: 772380
+MD5sum: 8334e9ccd6647a917146e367902cc5b5
+SHA1: fd5e8ac123afaa75a7fe50005d0d92c611293760
+SHA256: 46a6f9c05fc8d671d8135d0a4cc31c94be2a57bf401acdf0ecdd13b2a561f596
+Section: kernel
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Firmware Package
+
+Package: nvidia-l4t-init
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 185
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libstdc++6
+Provides: nvidia-l4t-init (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-init/nvidia-l4t-init_36.5.2-20260716114719+switch1_arm64.deb
+Size: 43060
+MD5sum: 520a34d72240d186adb5028b029abf1f
+SHA1: 3ab6c51eb5c72853668b46632c32df74f1d45094
+SHA256: 0cf78c1bfb65872625df049993a04dc5d743b11f2cdedaec949d0a22846bf39b
+Section: admin
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Init debian package
+
+Package: nvidia-l4t-multimedia
+Version: 36.5.2-20260716114719
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 34114
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libasound2, libc6, libcairo2, libdatrie1, libegl1, libexpat1, libfontconfig1, libgcc-s1, libgles2, libglib2.0-0, libglvnd0, libgstreamer1.0-0, libgstreamer-plugins-bad1.0-0, libgstreamer-plugins-base1.0-0, libharfbuzz0b, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libstdc++6, libx11-6, libxau6, libxcb1, libxext6, libxrender1, zlib1g, nvidia-l4t-cuda (= 36.5.2-20260716114719) | libcuda1 | libcuda.so.1, nvidia-l4t-multimedia-utils (= 36.5.2-20260716114719), nvidia-l4t-nvsci (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-multimedia/nvidia-l4t-multimedia_36.5.2-20260716114719_arm64.deb
+Size: 12966706
+MD5sum: cc3cbec19eb00117eb5b2fa0ff18ccdd
+SHA1: 449b977745e9ee9edcc9ac71689fd412ce34cc18
+SHA256: 933d023cb2a0a129102c50035664fcec9a7a03059dd16830905f0f3569c39bbd
+Section: graphics
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Multimedia Package
+
+Package: nvidia-l4t-multimedia-utils
+Version: 36.5.2-20260716114719
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 803
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libcairo2, libdatrie1, libegl1, libexpat1, libfontconfig1, libgcc-s1, libgles2, libglib2.0-0, libglvnd0, libharfbuzz0b, libpangoft2-1.0-0, libpcre3, libpixman-1-0, libstdc++6, libx11-6, libxau6, libxcb1, libxext6, libxrender1, zlib1g
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-multimedia-utils/nvidia-l4t-multimedia-utils_36.5.2-20260716114719_arm64.deb
+Size: 271842
+MD5sum: c70d0ee1e65029899cbe5d8f3f713e28
+SHA1: d28aa33473e8e23bafa4c56604399d5d1a41c713
+SHA256: 9ccb48b11743bf69c3d43352b81f25b87b5613ebb69b43b1bf55e18f15867458
+Section: graphics
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Multimedia Package
+
+Package: nvidia-l4t-nvml
+Version: 36.5.2-20260716114719
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 2327
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libstdc++6
+Provides: libnvidia-ml.so.1, libnvidia-ml1
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-nvml/nvidia-l4t-nvml_36.5.2-20260716114719_arm64.deb
+Size: 860688
+MD5sum: 204386f18c26a92b1b9c4f187edde686
+SHA1: 8aee7b6f3ab831619539c8e9d47b0f2a0025b78f
+SHA256: 2ac58e8108ddef85c67aabdaf698ce7eae3a706a185c292c15ccf0eb2292e96b
+Section: libs
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA NVML Package
+
+Package: nvidia-l4t-nvsci
+Version: 36.5.2-20260716114719
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 1188
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libgcc-s1, libstdc++6
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-nvsci/nvidia-l4t-nvsci_36.5.2-20260716114719_arm64.deb
+Size: 416386
+MD5sum: b017cfc2795bd57cb8878a0b897bd2d5
+SHA1: 9f415943f0abba10e0e532c74750109b2f66dba2
+SHA256: 087c036e14dc15828ae3ef0a180639e3c4025906d9aa40fbf89479931663aa8d
+Section: libs
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA NvSci Package
+
+Package: nvidia-l4t-oem-config
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 50
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Provides: nvidia-l4t-oem-config (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-oem-config/nvidia-l4t-oem-config_36.5.2-20260716114719+switch1_arm64.deb
+Size: 13444
+MD5sum: 048dfc8923bb730c6b055f08e17c06a1
+SHA1: c3070a9531dc84c033a437c28ff81f2c129b9d25
+SHA256: 3620cfaab28d7945be9d473adb1ac1b655d75d411c713eb14f33eec13746ae64
+Section: Utils
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA OEM-Config Package
+
+Package: nvidia-l4t-wayland
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 87
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libffi8, libwayland-client0, libwayland-server0
+Provides: nvidia-l4t-wayland (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-wayland/nvidia-l4t-wayland_36.5.2-20260716114719+switch1_arm64.deb
+Size: 30960
+MD5sum: 154333a6cbf332dac3444d4ab04ba814
+SHA1: 795cc8e75b499a2fb636d49d499a59f1890b2073
+SHA256: 8d5c5cf86421861441b2bb195f96eaf7c4f7ff80d62bc583f17f5752d707c2b0
+Section: virtual
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Wayland Package
+
+Package: nvidia-l4t-x11
+Version: 36.5.2-20260716114719
+Architecture: arm64
+Maintainer: NVIDIA Corporation
+Installed-Size: 237
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, nvidia-l4t-firmware (= 36.5.2-20260716114719), nvidia-l4t-init (= 36.5.2-20260716114719)
+Filename: pool/noble-36-5/main-36-5/n/nvidia-l4t-x11/nvidia-l4t-x11_36.5.2-20260716114719_arm64.deb
+Size: 110972
+MD5sum: ad8859daa00880a2e3373398d6f57736
+SHA1: 833d06ff74e89cf3979007ba6bd78745a14aac31
+SHA256: 0cd1a6bc32d96ac938f13ced37b663977280ebf08ace262a84d6f66e19eaac06
+Section: x11
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA X11 Package
+
+Package: switch-cuda-36-5
+Version: 1.0-0
+Architecture: all
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Installed-Size: 13
+Pre-Depends: xdelta3
+Depends: nvidia-l4t-cuda (>= 36.5), nvidia-l4t-cuda (<< 36.6), ca-certificates
+Filename: pool/noble-36-5/main-36-5/s/switch-cuda-36-5/switch-cuda-36-5_1.0-0_all.deb
+Size: 12092
+MD5sum: b9ed40e70450e4fd0a1cbcb6db8c5182
+SHA1: aca47fa8e195178892ba04227eb2b1e17786a63d
+SHA256: 2f35016b0bb7120324ceb82a20307c95a7261b0f9210a546f1ce94d6728cf5d9
+Section: embedded
+Priority: optional
+Homepage: https://gitlab.com/switchroot
+Description: NVIDIA's CUDA 12.6 repository for L4T 36.5.2 on the Tegra X1
+ Adds NVIDIA's own Jetson repository, limited to the CUDA packages that work
+ on the Tegra X1. Run apt update, then install for example
+ cuda-libraries-12-6 or cuda-toolkit-12-6.
+ Also makes cuFFT work with large transforms, with a binary diff that is
+ applied on the device and undone when this package is removed.
+
+Package: switch-flatpak-36-5
+Version: 1.0-0
+Architecture: arm64
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Installed-Size: 3
+Pre-Depends: flatpak
+Depends: gnome-software-plugin-flatpak | plasma-discover-backend-flatpak, nvidia-l4t-core (>= 36.5), nvidia-l4t-core (<< 36.6), nvidia-l4t-3d-core (>= 36.5), nvidia-l4t-wayland (>= 36.5), switch-r36-fixes
+Conflicts: switch-flatpak, switch-flatpak-32-7
+Replaces: switch-flatpak, switch-flatpak-32-7
+Filename: pool/noble-36-5/main-36-5/s/switch-flatpak-36-5/switch-flatpak-36-5_1.0-0_arm64.deb
+Size: 2620
+MD5sum: be0a5b6c259da521a404fa438071f4d9
+SHA1: 23a399bb01c9bb3a0c5b49dda659fe88a7081fdc
+SHA256: be2816347dd561b77d989c0db0fe7bde5eacbca1f3726f92e3ae0d2f23b66c2c
+Section: embedded
+Priority: required
+Homepage: https://gitlab.com/switchroot
+Description: Switch L4T Flatpak Support
+
+Package: switch-r36-driver-patches
+Version: 1.0-0
+Architecture: all
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Installed-Size: 4
+Pre-Depends: bsdiff
+Depends: nvidia-l4t-3d-core (>= 36.5), nvidia-l4t-3d-core (<< 36.6), nvidia-l4t-multimedia (>= 36.5), nvidia-l4t-multimedia (<< 36.6)
+Filename: pool/noble-36-5/main-36-5/s/switch-r36-driver-patches/switch-r36-driver-patches_1.0-0_all.deb
+Size: 3964
+MD5sum: 94f5909e196cd1b7ea3c250519d4d4cc
+SHA1: bdf411fb66c89de744bbaf95695d6a80332f3e3c
+SHA256: 8bb9863a3fb488faca9e6a69d768ec95c5e230e57e5769cf5b3f06b3513f7619
+Section: embedded
+Priority: optional
+Homepage: https://gitlab.com/switchroot
+Description: Tegra X1 driver patches for L4T 36.5.2
+ Fixes 10-bit HEVC decoding and H.264/HEVC encoding, and lowers the cost of
+ small Vulkan draws. Applied on the device as binary diffs, undone when this
+ package is removed. ONLY FOR THE TEGRA X1, not valid for other NVIDIA GPUs.
+
+Package: switch-r36-fixes
+Version: 1.0-1
+Architecture: arm64
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Installed-Size: 1861
+Depends: libc6 (>= 2.38), nvidia-l4t-core (>= 36.5), nvidia-l4t-core (<< 36.6), nvidia-l4t-multimedia-utils (>= 36.5), nvidia-l4t-multimedia (>= 36.5)
+Filename: pool/noble-36-5/main-36-5/s/switch-r36-fixes/switch-r36-fixes_1.0-1_arm64.deb
+Size: 356244
+MD5sum: 76c4833fd9537e1f8babcb4dfc4ed1cb
+SHA1: 918def54ca3e8e8661de3cec9c394bff108f7541
+SHA256: ee34ac4366ff392d68d6c3327017085c999b132d742aa0927aadc1e52f7f9e94
+Section: embedded
+Priority: optional
+Homepage: https://gitlab.com/switchroot
+Description: Tegra X1 fixes for L4T 36.5.2
+ Vulkan layers (rendering fixes, hardware video decoding), a libnvbuf_utils
+ replacement for programs built for L4T 32, and KWin settings against stutter,
+ and an X server module that lets 32-bit windows go straight to the display.
+

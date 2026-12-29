@@ -1146,17 +1146,18 @@ Description: Xlib/XCB interface library
  https://gitlab.freedesktop.org/xorg/lib/libX11
 
 Package: nintendo-switch-meta
-Version: 1.0-11+24.04
+Version: 1.0-12+24.04
 Architecture: arm64
 Essential: yes
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Depends: switch-dock-handler, switch-alsa-ucm2, switch-touch-rules, switch-l4t-configs, switch-dconf-customizations, joycond, switch-joystick-mouse, switch-bsp, switch-flatpak | switch-flatpak-32-7, switch-l4t-repo, vk-layer-tegra-dc-present
+Installed-Size: 2
+Depends: switch-dock-handler, switch-alsa-ucm2, switch-touch-rules, switch-l4t-configs, switch-dconf-customizations, joycond, switch-joystick-mouse, switch-bsp, switch-flatpak | switch-flatpak-32-7 | switch-flatpak-36-5, switch-l4t-repo, vk-layer-tegra-dc-present
 Recommends: switch-gnome | switch-kde | switch-unity, switch-multimedia
-Filename: pool/noble/n/nintendo-switch-meta/nintendo-switch-meta_1.0-11+24.04_arm64.deb
-Size: 2026
-MD5sum: 0619b22b0755565f04392e00cb0c5bfc
-SHA1: 51e010f04001eb40b25e1bd8e4878432c066abbe
-SHA256: 4629e9a63602f6569947b2b1d4313bd7c6b5e49727776a08aa79be39913c2a3d
+Filename: pool/noble/n/nintendo-switch-meta/nintendo-switch-meta_1.0-12+24.04_arm64.deb
+Size: 2332
+MD5sum: 68f50e6dce0990907b1c1708d8afee73
+SHA1: 59b6e2578ebbe671f06bf0c9935126bc42e56f43
+SHA256: 04f2fe9f907cd1714c31c3fb8fb18045745f8a01ec8d7b65c9cd4a28cfae5179
 Section: embedded
 Priority: required
 Homepage: https://gitlab.com/switchroot
@@ -1701,18 +1702,18 @@ Homepage: https://gitlab.com/switchroot
 Description: ALSA UCM2 configuration for the Nintendo Switch
 
 Package: switch-bsp
-Version: 5.1.2-34+24.04
+Version: 5.1.2-35+24.04
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Pre-Depends: nvidia-bsp-32-3 | nvidia-bsp-32-7
+Pre-Depends: nvidia-bsp-32-3 | nvidia-bsp-32-7 | nvidia-bsp-36-5
 Breaks: switch-kernel-headers, switch-kde (<< 1.0-11), switch-unity (<< 1.0-9), switch-touch-rules (<< 2.0), switch-dock-handler (<< 3.0-1)
 Replaces: switch-kernel-headers
 Provides: switch-kernel-headers, linux-headers
-Filename: pool/noble/s/switch-bsp/switch-bsp_5.1.2-34+24.04_all.deb
-Size: 41672158
-MD5sum: c706240109655733d010b353e4ac3731
-SHA1: 541c6ec02189cbe43957d64d1ba45af52c5ff0de
-SHA256: 3652c4303bf274e9148fde70ef6023c6cb3ade48b6d1170179d9caba6b975f4e
+Filename: pool/noble/s/switch-bsp/switch-bsp_5.1.2-35+24.04_all.deb
+Size: 42654002
+MD5sum: 7927959c24c6f4071d9579aa0eea6dbf
+SHA1: a5286dae52c3d615f91cb47ef80f5181bc29dd17
+SHA256: b362a19976a216b4fa0ae4c58dbf50c1a095d565ca7d4d45f3973877e7192a67
 Section: embedded
 Priority: required
 Homepage: https://gitlab.com/switchroot
@@ -1814,15 +1815,16 @@ Homepage: https://gitlab.com/switchroot
 Description: Metapackage for KDE only Nintendo Switch configuration packages
 
 Package: switch-l4t-configs
-Version: 1.5-18+24.04
+Version: 1.5-19+24.04
 Architecture: all
 Maintainer: CTCaer <ctcaer@gmail.com>
+Installed-Size: 1701
 Depends: yad, libhidapi-hidraw0, imagemagick
-Filename: pool/noble/s/switch-l4t-configs/switch-l4t-configs_1.5-18+24.04_all.deb
-Size: 521184
-MD5sum: 9ad35d3024b8f06fa3d47e3ff48ed3b8
-SHA1: 3f36abc7fc3eb4cbc11abdbddee7b43166f76a92
-SHA256: bbd4a46c1cfbef0f93c1fb88c92c7b98d61d21bdaf2ed955b514fe1898a4acc5
+Filename: pool/noble/s/switch-l4t-configs/switch-l4t-configs_1.5-19+24.04_all.deb
+Size: 483976
+MD5sum: 7c9441929234d6cd317af8684ff5b912
+SHA1: 8ed92261025cdd3610ca05326ae0e570edcff5ab
+SHA256: b46038cd0433e1700b7492a885ad84c66c68c355596058a02368145d400ebb97
 Section: embedded
 Priority: required
 Description: L4T Configs for Nintendo Switch
@@ -1913,15 +1915,15 @@ Homepage: https://gitlab.com/switchroot
 Description: Metapackage for Unity only Nintendo Switch configuration packages
 
 Package: vk-layer-tegra-dc-present
-Version: 1.0-0
+Version: 1.0-1
 Architecture: arm64
 Maintainer: theofficialgman <dofficialgman@gmail.com>
 Depends: libc6 (>= 2.34)
-Filename: pool/noble/main/v/vk-layer-tegra-dc-present/vk-layer-tegra-dc-present_1.0-0_arm64.deb
-Size: 259880
-MD5sum: bd6c6164962f764af9c4624a6a615274
-SHA1: 7fb53c4d85945c77ec82eb438ae7c0cea045d3fe
-SHA256: a6838f3c1b4bc5392e7e0a51d3fd292c78e2f07f00825b6c988ee24b97dd549f
+Filename: pool/noble/main/v/vk-layer-tegra-dc-present/vk-layer-tegra-dc-present_1.0-1_arm64.deb
+Size: 274592
+MD5sum: e360deae51e63306d13d133b10250f54
+SHA1: 521e43e9ef381be07a3f1855e2921e3c64583f92
+SHA256: 53006c842d78f803c36a55cbfd7993c2b1eb6dd8cf0736d3918a2d30703770bc
 Section: embedded
 Priority: optional
 Homepage: https://github.com/theofficialgman/vk_layer_tegra_dc_present
