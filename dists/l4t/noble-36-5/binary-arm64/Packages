@@ -308,16 +308,15 @@ Description: Tegra X1 driver patches for L4T 36.5.2
  package is removed. ONLY FOR THE TEGRA X1, not valid for other NVIDIA GPUs.
 
 Package: switch-r36-fixes
-Version: 1.0-1
+Version: 1.0-2
 Architecture: arm64
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Installed-Size: 1861
 Depends: libc6 (>= 2.38), nvidia-l4t-core (>= 36.5), nvidia-l4t-core (<< 36.6), nvidia-l4t-multimedia-utils (>= 36.5), nvidia-l4t-multimedia (>= 36.5)
-Filename: pool/noble-36-5/main-36-5/s/switch-r36-fixes/switch-r36-fixes_1.0-1_arm64.deb
-Size: 356244
-MD5sum: 76c4833fd9537e1f8babcb4dfc4ed1cb
-SHA1: 918def54ca3e8e8661de3cec9c394bff108f7541
-SHA256: ee34ac4366ff392d68d6c3327017085c999b132d742aa0927aadc1e52f7f9e94
+Filename: pool/noble-36-5/main-36-5/s/switch-r36-fixes/switch-r36-fixes_1.0-2_arm64.deb
+Size: 419278
+MD5sum: 67e1999d1465a61ed7d228fa21dd2425
+SHA1: 1ece2d65815cd81c2abccafa61a15e924f6d42d8
+SHA256: 0f41307b60d57c1a195a71204560ca05ca3b3301f5ab549bb993f0b11b70f77d
 Section: embedded
 Priority: optional
 Homepage: https://gitlab.com/switchroot
