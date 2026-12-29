@@ -2537,15 +2537,15 @@ Homepage: https://gitlab.com/switchroot
 Description: Dummy deb that previously housed Udev rules to rotate touchscreen on the Nintendo Switch. No longer required with latest kernel.
 
 Package: vk-layer-tegra-dc-present
-Version: 1.0-1
+Version: 1.0-2
 Architecture: arm64
 Maintainer: theofficialgman <dofficialgman@gmail.com>
 Depends: libc6 (>= 2.34)
-Filename: pool/jammy/main/v/vk-layer-tegra-dc-present/vk-layer-tegra-dc-present_1.0-1_arm64.deb
-Size: 274592
-MD5sum: e360deae51e63306d13d133b10250f54
-SHA1: 521e43e9ef381be07a3f1855e2921e3c64583f92
-SHA256: 53006c842d78f803c36a55cbfd7993c2b1eb6dd8cf0736d3918a2d30703770bc
+Filename: pool/jammy/main/v/vk-layer-tegra-dc-present/vk-layer-tegra-dc-present_1.0-2_arm64.deb
+Size: 278796
+MD5sum: 9b163ed3c9a2c69f9268f3f68db1d8db
+SHA1: 9ed5120277ea917b02f5d900e433e43948ff2ec3
+SHA256: b1c830d0b3aff655f7498ef455a334b0fa2f915f5b9feb679df038d9a6558866
 Section: embedded
 Priority: optional
 Homepage: https://github.com/theofficialgman/vk_layer_tegra_dc_present
