@@ -1,19 +1,17 @@
 Package: nvidia-bsp-36-5
-Version: 1.0-1
+Version: 1.0-2
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Installed-Size: 3
-Depends: nvidia-l4t-configs (>= 36.5.2-20260716114719+switch1), nvidia-l4t-init (>= 36.5.2-20260716114719+switch1), nvidia-l4t-firmware (>= 36.5.2-20260716114719+switch1), nvidia-l4t-core (>= 36.5.2-20260716114719+switch1), nvidia-l4t-wayland (>= 36.5.2-20260716114719+switch1), nvidia-l4t-x11 (= 36.5.2-20260716114719), nvidia-l4t-3d-core (= 36.5.2-20260716114719), nvidia-l4t-cuda (= 36.5.2-20260716114719), nvidia-l4t-nvsci (= 36.5.2-20260716114719), nvidia-l4t-nvml (= 36.5.2-20260716114719), nvidia-l4t-multimedia (= 36.5.2-20260716114719), nvidia-l4t-multimedia-utils (= 36.5.2-20260716114719), nvidia-l4t-oem-config (>= 36.5.2-20260716114719+switch1), switch-r36-fixes, notify-osd
-Recommends: switch-r36-driver-patches
-Conflicts: nvidia-l4t-tools, nvidia-l4t-libvulkan, nvidia-bsp-32-3, nvidia-bsp-32-7, switch-flatpak, switch-flatpak-32-7
+Depends: nvidia-l4t-configs (>= 36.5.2-20260716114719+switch1), nvidia-l4t-init (>= 36.5.2-20260716114719+switch1), nvidia-l4t-firmware (>= 36.5.2-20260716114719+switch1), nvidia-l4t-core (>= 36.5.2-20260716114719+switch1), nvidia-l4t-wayland (>= 36.5.2-20260716114719+switch1), nvidia-l4t-x11 (= 36.5.2-20260716114719), nvidia-l4t-3d-core (= 36.5.2-20260716114719), nvidia-l4t-cuda (= 36.5.2-20260716114719), nvidia-l4t-nvsci (= 36.5.2-20260716114719), nvidia-l4t-nvml (= 36.5.2-20260716114719), nvidia-l4t-multimedia (= 36.5.2-20260716114719), nvidia-l4t-multimedia-utils (= 36.5.2-20260716114719), nvidia-l4t-oem-config (>= 36.5.2-20260716114719+switch1), switch-r36-fixes, switch-r36-driver-patches (>= 1.1-0), notify-osd
+Conflicts: nvidia-l4t-tools, nvidia-l4t-libvulkan, nvidia-bsp-32-3, nvidia-bsp-32-7, switch-flatpak, switch-flatpak-32-7, vk-layer-tegra-dc-present
 Breaks: switch-bsp (<< 5.1.2-35)
 Replaces: nvidia-l4t-tools, nvidia-bsp-32-3, nvidia-bsp-32-7
 Provides: nvidia-l4t-tools (= 36.5.2-20260716114719)
-Filename: pool/noble-36-5/main-36-5/n/nvidia-bsp-36-5/nvidia-bsp-36-5_1.0-1_all.deb
-Size: 3196
-MD5sum: 6fda88427b5c25b40a06525c082a99a0
-SHA1: 048c6328f86d951397e9025aa349f661ec9aff8d
-SHA256: 66798045bd45d8dca90c30b8105bea13a2bdf97f969f8815dcfa30fa75bae513
+Filename: pool/noble-36-5/main-36-5/n/nvidia-bsp-36-5/nvidia-bsp-36-5_1.0-2_all.deb
+Size: 2898
+MD5sum: 7e6bd2aae28ace44e16b1e010e1ed52a
+SHA1: 6694a3a4a2f0a91256e7c6781566d0deeb94d577
+SHA256: 0e361990a8957045d78f14c8862a763bee5d38275811de66ba9b60ba410147b1
 Section: embedded
 Priority: required
 Homepage: https://gitlab.com/switchroot
@@ -42,22 +40,22 @@ Description: NVIDIA's CUDA 12.6 repository for L4T 36.5.2 on the Tegra X1
  applied on the device and undone when this package is removed.
 
 Package: switch-r36-driver-patches
-Version: 1.0-0
+Version: 1.1-0
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Installed-Size: 4
 Pre-Depends: bsdiff
 Depends: nvidia-l4t-3d-core (>= 36.5), nvidia-l4t-3d-core (<< 36.6), nvidia-l4t-multimedia (>= 36.5), nvidia-l4t-multimedia (<< 36.6)
-Filename: pool/noble-36-5/main-36-5/s/switch-r36-driver-patches/switch-r36-driver-patches_1.0-0_all.deb
-Size: 3964
-MD5sum: 94f5909e196cd1b7ea3c250519d4d4cc
-SHA1: bdf411fb66c89de744bbaf95695d6a80332f3e3c
-SHA256: 8bb9863a3fb488faca9e6a69d768ec95c5e230e57e5769cf5b3f06b3513f7619
+Filename: pool/noble-36-5/main-36-5/s/switch-r36-driver-patches/switch-r36-driver-patches_1.1-0_all.deb
+Size: 6828
+MD5sum: bb0199f87b403847b4ae7d0d7a70ee56
+SHA1: 51bde33cdd1d1f5206678f6ab269cc57f4023682
+SHA256: d60e07daabb07bab7424cebdb263f249d36a93e8e722b85cfd7416e12ef2891d
 Section: embedded
 Priority: optional
 Homepage: https://gitlab.com/switchroot
 Description: Tegra X1 driver patches for L4T 36.5.2
- Fixes 10-bit HEVC decoding and H.264/HEVC encoding, and lowers the cost of
- small Vulkan draws. Applied on the device as binary diffs, undone when this
+ Fixes 10-bit HEVC decoding and H.264/HEVC encoding, lowers the cost of
+ small Vulkan draws, and lets full-screen Vulkan windows flip, without tearing,
+ when desktop effects are off. Applied on the device as binary diffs, undone when this
  package is removed. ONLY FOR THE TEGRA X1, not valid for other NVIDIA GPUs.
 

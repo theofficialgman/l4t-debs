@@ -1146,37 +1146,36 @@ Description: Xlib/XCB interface library
  https://gitlab.freedesktop.org/xorg/lib/libX11
 
 Package: nintendo-switch-meta
-Version: 1.0-12+24.04
+Version: 1.0-13+24.04
 Architecture: arm64
 Essential: yes
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Installed-Size: 2
-Depends: switch-dock-handler, switch-alsa-ucm2, switch-touch-rules, switch-l4t-configs, switch-dconf-customizations, joycond, switch-joystick-mouse, switch-bsp, switch-flatpak | switch-flatpak-32-7 | switch-flatpak-36-5, switch-l4t-repo, vk-layer-tegra-dc-present
+Depends: switch-dock-handler, switch-alsa-ucm2, switch-touch-rules, switch-l4t-configs, switch-dconf-customizations, joycond, switch-joystick-mouse, switch-bsp, switch-flatpak | switch-flatpak-32-7 | switch-flatpak-36-5, switch-l4t-repo
 Recommends: switch-gnome | switch-kde | switch-unity, switch-multimedia
-Filename: pool/noble/n/nintendo-switch-meta/nintendo-switch-meta_1.0-12+24.04_arm64.deb
-Size: 2332
-MD5sum: 68f50e6dce0990907b1c1708d8afee73
-SHA1: 59b6e2578ebbe671f06bf0c9935126bc42e56f43
-SHA256: 04f2fe9f907cd1714c31c3fb8fb18045745f8a01ec8d7b65c9cd4a28cfae5179
+Filename: pool/noble/n/nintendo-switch-meta/nintendo-switch-meta_1.0-13+24.04_arm64.deb
+Size: 2010
+MD5sum: b1ecf242a6b38fc8336c994a7dbb3d51
+SHA1: db6c19e1d5e4ca06163ac140295e6f7d2be9d3e5
+SHA256: 7f14985b3669be84dc19c42d8692400ee7a5050804f7fd6fe2930cc45b2bd6a9
 Section: embedded
 Priority: required
 Homepage: https://gitlab.com/switchroot
 Description: Metapackage for all Nintendo Switch configuration packages
 
 Package: nvidia-bsp-32-3
-Version: 1.0-6
+Version: 1.0-7
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Depends: nvidia-l4t-configs (= 32.3.1-20191209225816), nvidia-l4t-init (= 32.3.1-20191209225816), nvidia-l4t-firmware (= 32.3.1-20191209225816), nvidia-l4t-core (= 32.3.1-20191209225816), nvidia-l4t-3d-core (= 32.3.1-20191209225816), nvidia-l4t-cuda (= 32.3.1-20191209225816), nvidia-l4t-multimedia (= 32.3.1-20191209225816), nvidia-l4t-multimedia-utils (= 32.3.1-20191209225816), nvidia-l4t-oem-config (= 32.3.1-20191209225816), notify-osd
+Depends: nvidia-l4t-configs (= 32.3.1-20191209225816), nvidia-l4t-init (= 32.3.1-20191209225816), nvidia-l4t-firmware (= 32.3.1-20191209225816), nvidia-l4t-core (= 32.3.1-20191209225816), nvidia-l4t-3d-core (= 32.3.1-20191209225816), nvidia-l4t-cuda (= 32.3.1-20191209225816), nvidia-l4t-multimedia (= 32.3.1-20191209225816), nvidia-l4t-multimedia-utils (= 32.3.1-20191209225816), nvidia-l4t-oem-config (= 32.3.1-20191209225816), notify-osd, vk-layer-tegra-dc-present
 Conflicts: nvidia-l4t-tools, nvidia-bsp-32-7, switch-flatpak-32-7, switch-bsp (<< 5.1.2-12)
 Breaks: nvidia-l4t-firmware (>> 32.3.1-20191209225816)
 Replaces: nvidia-l4t-tools, nvidia-bsp-32-7
 Provides: nvidia-l4t-tools (= 32.3.1-20191209225816)
-Filename: pool/noble/main/n/nvidia-bsp-32-3/nvidia-bsp-32-3_1.0-6_all.deb
-Size: 2022
-MD5sum: f8313d03e5cb8beaca7c85e9738154ea
-SHA1: f138f92ea94216b6bff7b3730e9a61f64c817b02
-SHA256: f98dcdfc4082afb0ccc9cad8f155dccc013028a9baddeb5a73c2c4511b070b6d
+Filename: pool/noble/main/n/nvidia-bsp-32-3/nvidia-bsp-32-3_1.0-7_all.deb
+Size: 2044
+MD5sum: 518391fc700ba4b3515a3585b7461dd1
+SHA1: 72c0751b215e25b021df3a954d12ba9537f3d401
+SHA256: a0bee49a9c28ab5d06204c6310f9eecf0a64435150794da7370c98946f6b76f3
 Section: embedded
 Priority: required
 Homepage: https://gitlab.com/switchroot
