@@ -1,17 +1,17 @@
 Package: nvidia-bsp-36-5
-Version: 1.0-2
+Version: 1.0-3
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Depends: nvidia-l4t-configs (>= 36.5.2-20260716114719+switch1), nvidia-l4t-init (>= 36.5.2-20260716114719+switch1), nvidia-l4t-firmware (>= 36.5.2-20260716114719+switch1), nvidia-l4t-core (>= 36.5.2-20260716114719+switch1), nvidia-l4t-wayland (>= 36.5.2-20260716114719+switch1), nvidia-l4t-x11 (= 36.5.2-20260716114719), nvidia-l4t-3d-core (= 36.5.2-20260716114719), nvidia-l4t-cuda (= 36.5.2-20260716114719), nvidia-l4t-nvsci (= 36.5.2-20260716114719), nvidia-l4t-nvml (= 36.5.2-20260716114719), nvidia-l4t-multimedia (= 36.5.2-20260716114719), nvidia-l4t-multimedia-utils (= 36.5.2-20260716114719), nvidia-l4t-oem-config (>= 36.5.2-20260716114719+switch1), switch-r36-fixes, switch-r36-driver-patches (>= 1.1-0), notify-osd
+Depends: nvidia-l4t-configs (>= 36.5.2-20260716114719+switch1), nvidia-l4t-init (>= 36.5.2-20260716114719+switch1), nvidia-l4t-firmware (>= 36.5.2-20260716114719+switch1), nvidia-l4t-core (>= 36.5.2-20260716114719+switch1), nvidia-l4t-wayland (>= 36.5.2-20260716114719+switch1), nvidia-l4t-x11 (= 36.5.2-20260716114719), nvidia-l4t-3d-core (= 36.5.2-20260716114719), nvidia-l4t-cuda (= 36.5.2-20260716114719), nvidia-l4t-nvsci (= 36.5.2-20260716114719), nvidia-l4t-nvml (= 36.5.2-20260716114719), nvidia-l4t-multimedia (= 36.5.2-20260716114719), nvidia-l4t-multimedia-utils (= 36.5.2-20260716114719), nvidia-l4t-oem-config (>= 36.5.2-20260716114719+switch1), switch-r36-fixes, switch-r36-driver-patches (>= 1.1-0), switch-l4t-repo (>= 1.0-1), notify-osd
 Conflicts: nvidia-l4t-tools, nvidia-l4t-libvulkan, nvidia-bsp-32-3, nvidia-bsp-32-7, switch-flatpak, switch-flatpak-32-7, vk-layer-tegra-dc-present
 Breaks: switch-bsp (<< 5.1.2-35)
 Replaces: nvidia-l4t-tools, nvidia-bsp-32-3, nvidia-bsp-32-7
 Provides: nvidia-l4t-tools (= 36.5.2-20260716114719)
-Filename: pool/noble-36-5/main-36-5/n/nvidia-bsp-36-5/nvidia-bsp-36-5_1.0-2_all.deb
-Size: 2898
-MD5sum: 7e6bd2aae28ace44e16b1e010e1ed52a
-SHA1: 6694a3a4a2f0a91256e7c6781566d0deeb94d577
-SHA256: 0e361990a8957045d78f14c8862a763bee5d38275811de66ba9b60ba410147b1
+Filename: pool/noble-36-5/main-36-5/n/nvidia-bsp-36-5/nvidia-bsp-36-5_1.0-3_all.deb
+Size: 1716
+MD5sum: c7c6e0532d4ae1a0c837d829b34c88e6
+SHA1: 25bf9fc06b82986580d1f0517771e34cb81fcc84
+SHA256: 4ba71cbc4071230014da95513a380e4468cc5010e5ba7800e5234455c58706d9
 Section: embedded
 Priority: required
 Homepage: https://gitlab.com/switchroot
@@ -245,17 +245,16 @@ Homepage: http://developer.nvidia.com/jetson
 Description: NVIDIA X11 Package
 
 Package: switch-cuda-36-5
-Version: 1.0-0
+Version: 1.0-1
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Installed-Size: 13
 Pre-Depends: xdelta3
 Depends: nvidia-l4t-cuda (>= 36.5), nvidia-l4t-cuda (<< 36.6), ca-certificates
-Filename: pool/noble-36-5/main-36-5/s/switch-cuda-36-5/switch-cuda-36-5_1.0-0_all.deb
-Size: 12092
-MD5sum: b9ed40e70450e4fd0a1cbcb6db8c5182
-SHA1: aca47fa8e195178892ba04227eb2b1e17786a63d
-SHA256: 2f35016b0bb7120324ceb82a20307c95a7261b0f9210a546f1ce94d6728cf5d9
+Filename: pool/noble-36-5/main-36-5/s/switch-cuda-36-5/switch-cuda-36-5_1.0-1_all.deb
+Size: 11748
+MD5sum: 0456c5e4d28edec01047bcdfb639a3ea
+SHA1: 5950a55ce4e84b5f282cc9f4f6577e27a773fc53
+SHA256: 27d336e181db9997b002bb8029578594c671f7e11546bfa3a5d3f4612141ae6f
 Section: embedded
 Priority: optional
 Homepage: https://gitlab.com/switchroot

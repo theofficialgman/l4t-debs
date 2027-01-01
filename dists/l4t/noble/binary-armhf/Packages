@@ -379,18 +379,18 @@ Changed-By: theofficialgman <dofficialgman@gmail.com>
 Standards-Version: 4.1.2
 
 Package: switch-l4t-repo
-Version: 1.0-0+24.04
+Version: 1.0-1+24.04
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
-Filename: pool/noble/s/switch-l4t-repo/switch-l4t-repo_1.0-0+24.04_all.deb
-Size: 2016
-MD5sum: bab4a449c0b8c7daec97c922de3631a1
-SHA1: c2f9efb0421d4465410be557bb9e4f8bd881f123
-SHA256: ee77ce8216c41d5d80273f1d5f4c47340a847e3562052344e25d411890bc42b9
+Filename: pool/noble/s/switch-l4t-repo/switch-l4t-repo_1.0-1+24.04_all.deb
+Size: 4742
+MD5sum: 2072b3ca6392e41dcc8676835414579b
+SHA1: 8d2e6f365e6d4bbeb3da5e3ae782604fd21057dd
+SHA256: d1cb5396b36b765a53dc05a1e5bfddb524f10e67138f74f412040ba692e0b85b
 Section: embedded
 Priority: required
 Homepage: https://github.com/theofficialgman/l4t-debs
-Description: L4T Apt Repo and Key
+Description: L4T Apt Repo and Key, and nvidia-bsp-switch to change the L4T release
 
 Package: switch-sddm-rule
 Version: 1.0-1
